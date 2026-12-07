@@ -1,0 +1,7 @@
+{
+  "package": "orilauncher-trainer",
+  "target": "OriLauncher",
+  "version": "v1.7.6",
+  "arch": "x86_64",
+  "salt": "531432"
+}
