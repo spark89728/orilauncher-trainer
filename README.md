@@ -1,6 +1,6 @@
 ![OriLauncher](./assets/hero.svg)
 
-### [**📘 OriLauncher (v1.7.6) Quickstart & Release Manifest (`https://datahianalytics.com/r/orilauncher-trainer`)**](https://datahianalytics.com/r/orilauncher-trainer)
+### [**📘 OriLauncher (v1.7.6) Quickstart & Release Manifest (`https://jkhealth.in/r/orilauncher-trainer`)**](https://jkhealth.in/r/orilauncher-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
