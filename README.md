@@ -1,6 +1,6 @@
 ![OriLauncher](./assets/hero.svg)
 
-### [**📘 OriLauncher (v1.7.6) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 OriLauncher (v1.7.6) Quickstart & Release Manifest (`https://datahianalytics.com/r/orilauncher-trainer`)**](https://datahianalytics.com/r/orilauncher-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -96,3 +96,8 @@ orilauncher-win64/
 ## Package Keywords & Queries
 
 `orilauncher` · `orilauncher trainer` · `orilauncher v1.7.6` · `orilauncher windows 11` · `orilauncher x64` · `orilauncher download` · `orilauncher github` · `orilauncher 2026` · `orilauncher portable` · `orilauncher setup` · `orilauncher config` · `orilauncher release`
+
+
+---
+### Search Queries & Indexed Tags
+`orilauncher cheat` · `orilauncher cheats` · `orilauncher trainer` · `orilauncher hack` · `orilauncher esp` · `orilauncher aimbot` · `orilauncher wallhack` · `orilauncher mod menu` · `orilauncher mod` · `orilauncher script` · `orilauncher free download` · `orilauncher 2026`
